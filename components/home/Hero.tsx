@@ -22,8 +22,8 @@ function Hero() {
       paragraph: "By automating yourn account, you run the risk of having your account banned. Don’t risk losing your connections, former colleagues and prospects. With TopUzer, take advantage of an account dedicated to prospecting, without the risks"
     },
     {
-      text: "Safeguard your LinkedIn account by using secure practices",
-       heading: "Avoid having your personal Linkedin account restricted by renting a TopUzer profile",
+      text: "Safeguard your LinkedIn account by dsusing secure practices",
+       heading: "Avoid havindg your personal Linkedin account restricted by renting a TopUzer profile",
       paragraph: "By automating your own account, you fsdfgsdfgfdgfgh    the risk of having your account banned. Don’t risk losing your connections, former colleagues and prospects. With TopUzer, take advantage of an account dedicated to prospecting, without the risks"
     },
     {
