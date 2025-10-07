@@ -15,17 +15,21 @@ export default function Navbar() {
         <div className="flex items-center gap-6 md:gap-10">
           {/* Logo */}
           <Link href="/">
-            <motion.h1 
-              className="text-3xl md:text-4xl font-bold text-white tracking-tight cursor-pointer"
-              whileHover={{ scale: 1.05 }}
-              transition={{ type: "spring", stiffness: 400 }}
-            >
-              Lindefy
-            </motion.h1>
+            <motion.div whileHover={{ scale: 1.05 }}
+            
+              transition={{ type: "spring", stiffness: 400 }} className="flex item-center justify-center">
+              <motion.img src={'/assets/logo.svg'} />
+              <motion.h1
+                className="ms-1 text-3xl md:text-4xl font-bold text-white tracking-tight cursor-pointer"
+
+              >
+                Lindefy
+              </motion.h1>
+            </motion.div>
           </Link>
 
           {/* Desktop Navigation */}
-          <motion.div 
+          <motion.div
             className="hidden lg:flex items-center gap-[58px] px-[48px] py-[18px] rounded-[65px] border-gradient-blue bg-[#0a0a0a]"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -37,7 +41,7 @@ export default function Navbar() {
               onMouseEnter={() => setIsServicesOpen(true)}
               onMouseLeave={() => setIsServicesOpen(false)}
             >
-              <motion.button 
+              <motion.button
                 type="button"
                 className="flex items-center gap-2 text-white text-lg leading-none hover:text-blue-400 transition-colors"
                 whileHover={{ scale: 1.05 }}
@@ -54,7 +58,7 @@ export default function Navbar() {
               {/* Dropdown */}
               <AnimatePresence>
                 {isServicesOpen && (
-                  <motion.div 
+                  <motion.div
                     className="absolute top-full left-0 mt-4 w-[400px] bg-[#0a0a0a] border-gradient-blue rounded-2xl p-6 z-50"
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -152,7 +156,7 @@ export default function Navbar() {
         </div>
 
         {/* Right Section - Desktop */}
-        <motion.div 
+        <motion.div
           className="hidden lg:flex items-center gap-4 px-[18px] py-[10px] rounded-[65px] border-gradient-blue bg-[#0a0a0a]"
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -162,7 +166,7 @@ export default function Navbar() {
             Book a Meet
           </span>
           <Link href="/rent-account">
-            <motion.button 
+            <motion.button
               type="button"
               className="bg-[#0075FF] text-white -mr-2 cursor-pointer font-bold text-lg leading-none px-[16px] py-[12px] rounded-[32px] hover:bg-[#0066DD] transition-colors whitespace-nowrap"
               whileHover={{ scale: 1.05 }}
@@ -177,7 +181,7 @@ export default function Navbar() {
       {/* Mobile Menu */}
       <AnimatePresence>
         {isMobileMenuOpen && (
-          <motion.div 
+          <motion.div
             className="lg:hidden mt-6 p-6 bg-[#0a0a0a] border-gradient-blue rounded-2xl"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
@@ -203,7 +207,7 @@ export default function Navbar() {
                 </motion.button>
                 <AnimatePresence>
                   {isServicesOpen && (
-                    <motion.div 
+                    <motion.div
                       className="mt-2 ml-4 flex flex-col gap-2"
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
@@ -235,14 +239,14 @@ export default function Navbar() {
               </Link>
 
               {/* Mobile CTA */}
-              <motion.div 
+              <motion.div
                 className="mt-4 flex flex-col gap-3"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.2 }}
               >
                 <Link href="/book-meet">
-                  <motion.button 
+                  <motion.button
                     type="button"
                     className="w-full text-white text-base py-3 border-gradient-blue rounded-full bg-[#0a0a0a]"
                     whileTap={{ scale: 0.95 }}
@@ -251,7 +255,7 @@ export default function Navbar() {
                   </motion.button>
                 </Link>
                 <Link href="/rent-account">
-                  <motion.button 
+                  <motion.button
                     type="button"
                     className="w-full bg-[#0075FF] text-white text-base py-3 rounded-full hover:bg-[#0066DD] transition-colors"
                     whileTap={{ scale: 0.95 }}
