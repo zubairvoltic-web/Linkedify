@@ -5,7 +5,7 @@ import Link from "next/link";
 
 function Footer() {
   return (
-    <footer className="w-full bg-[#0B0B13] py-16 px-6">
+    <footer className="w-full bg-[#0B0B13] py-16 mt-12 px-6">
       {/* Footer Content */}
       <div className="max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-white">
         {/* Column 1: Services */}

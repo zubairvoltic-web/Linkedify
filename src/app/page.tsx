@@ -13,7 +13,7 @@ export default function Home() {
       <Prices/>
         <LinkedInToolsSection />
       <Services/>
-      <Footer/>
+      {/* <Footer/> */}
     
       
       

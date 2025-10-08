@@ -27,7 +27,7 @@ function Services() {
   ];
 
   return (
-    <div className="flex flex-col items-center justify-center my-16 px-4">
+    <div className="flex flex-col items-center justify-center mt-16 px-4">
       {/* Heading */}
       <motion.h1
         initial={{ opacity: 0, y: 40 }}

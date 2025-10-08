@@ -40,8 +40,8 @@ function Hero() {
   ];
 
   return (
-    <motion.div
-      className="flex flex-col justify-center items-center relative w-full bg-black overflow-hidden"
+    <motion.div 
+      className="flex flex-col justify-center items-center relative w-full overflow-hidden"
       initial={{ opacity: 0, y: 40 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -40 }}
@@ -49,7 +49,7 @@ function Hero() {
     >
       {/* Top Section */}
       <motion.div
-        className="flex flex-col items-center justify-center text-center px-4 pt-20 pb-7 bg-black text-gradient-white"
+        className="flex flex-col items-center justify-center text-center px-4 pt-20 pb-7 text-gradient-white"
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2, duration: 0.8 }}
