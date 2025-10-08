@@ -259,7 +259,7 @@ const AccountsSection: React.FC = () => {
   const containerRef = useRef<HTMLDivElement | null>(null);
 
   return (
-    <div className="w-full min-h-screen bg-[#0a0a0f] py-20 px-4">
+    <div className="w-full min-h-screen py-20 px-4">
       <GlobalSpotlight containerRef={containerRef} />
 
       <div className="max-w-7xl mx-auto" ref={containerRef}>
