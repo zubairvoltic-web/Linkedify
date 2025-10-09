@@ -9,14 +9,14 @@ export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <nav className="w-full py-8 px-4 md:px-8 lg:px-16">
+    <nav className="w-full py-8 px-4 md:px-8 lg:px-16 justify-between">
       <div className="max-w-[1440px] mx-auto flex items-center justify-between">
         {/* Left Section */}
         <div className="flex items-center gap-6 md:gap-10">
           {/* Logo */}
           <Link href="/">
             <motion.div whileHover={{ scale: 1.05 }}
-            
+
               transition={{ type: "spring", stiffness: 400 }} className="flex item-center justify-center">
               <motion.img src={'/assets/logo.svg'} />
               <motion.h1
@@ -37,7 +37,7 @@ export default function Navbar() {
           >
             {/* Services Dropdown */}
             <div
-              className="relative"
+              className="relative group"
               onMouseEnter={() => setIsServicesOpen(true)}
               onMouseLeave={() => setIsServicesOpen(false)}
             >
@@ -59,34 +59,26 @@ export default function Navbar() {
               <AnimatePresence>
                 {isServicesOpen && (
                   <motion.div
-                    className="absolute top-full left-0 mt-4 w-[400px] bg-[#0a0a0a] border-gradient-blue rounded-2xl p-6 z-50"
+                    className="absolute top-full left-0 mt-2 w-[400px] rounded-2xl p-6 z-50 border-gradient-blue overflow-hidden bg-black"
+                    style={{ isolation: 'isolate' }}
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -10 }}
                     transition={{ duration: 0.2 }}
                   >
                     <div className="flex flex-col gap-3">
-                      <motion.div whileHover={{ x: 5 }} transition={{ type: "spring", stiffness: 300 }}>
-                        <Link
-                          href="/services/rental-accounts"
-                          className="block text-white text-lg hover:text-blue-400 transition-colors"
-                        >
+                      <motion.div whileHover={{ x: 5 }}>
+                        <Link href="/services/rental-accounts" className="text-white text-lg hover:text-blue-400 transition-colors">
                           Rental Accounts
                         </Link>
                       </motion.div>
-                      <motion.div whileHover={{ x: 5 }} transition={{ type: "spring", stiffness: 300 }}>
-                        <Link
-                          href="/services/recovery-linkedin"
-                          className="block text-white text-lg hover:text-blue-400 transition-colors"
-                        >
+                      <motion.div whileHover={{ x: 5 }}>
+                        <Link href="/services/recovery-linkedin" className="text-white text-lg hover:text-blue-400 transition-colors">
                           Recovery LinkedIn Accounts
                         </Link>
                       </motion.div>
-                      <motion.div whileHover={{ x: 5 }} transition={{ type: "spring", stiffness: 300 }}>
-                        <Link
-                          href="/services/consulting"
-                          className="block text-white text-lg hover:text-blue-400 transition-colors"
-                        >
+                      <motion.div whileHover={{ x: 5 }}>
+                        <Link href="/services/consulting" className="text-white text-lg hover:text-blue-400 transition-colors">
                           Consulting For Growth
                         </Link>
                       </motion.div>
@@ -95,6 +87,7 @@ export default function Navbar() {
                 )}
               </AnimatePresence>
             </div>
+
 
             <motion.div whileHover={{ scale: 1.05 }}>
               <Link

@@ -7,7 +7,7 @@ import Prices from "../../components/home/Prices";
 import Footer from "../../components/Footer";
 export default function Home() {
   return (
-    <div className="bg-black">
+    <div className="">
       <Hero/>
       <TopUzerDetails/>
       <Prices/>

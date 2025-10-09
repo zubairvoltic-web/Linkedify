@@ -17,6 +17,7 @@ body {
   background-attachment: fixed;
   color: var(--foreground);
   min-height: 100vh;
+  isolation: isolate;
 }
 
 body::before {
@@ -34,7 +35,7 @@ body::before {
   background-size: contain;
   opacity: 0.6;
   pointer-events: none;
-  z-index: 0;
+  z-index: -1;
 }
 
 body > * {

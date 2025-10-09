@@ -2,11 +2,11 @@
 import { motion } from 'framer-motion'
 import Image from 'next/image';
 import React from 'react'
-import RealAccountsSection from '../../../components/rentalAccounts/RealAccountsSection'
-import GetAccount from '../../../components/rentalAccounts/GetAccount'
-import AccountsSection from '../../../components/rentalAccounts/Accounts';
-import ButtonWithLogo from '../../../components/frequentUsed/ButtonWithLogo';
-import RentAccountForMarket from '../../../components/frequentUsed/HeadinWithButton';
+import RealAccountsSection from '../../../../components/rentalAccounts/RealAccountsSection'
+import GetAccount from '../../../../components/frequentUsed/GetAccount'
+import AccountsSection from '../../../../components/rentalAccounts/Accounts';
+import ButtonWithLogo from '../../../../components/frequentUsed/ButtonWithLogo';
+import RentAccountForMarket from '../../../../components/frequentUsed/HeadinWithButton';
 
 
 function page() {

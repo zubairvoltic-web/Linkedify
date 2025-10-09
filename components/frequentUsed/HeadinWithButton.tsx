@@ -6,13 +6,13 @@ import ButtonWithLogo from './ButtonWithLogo'
 interface RentAccountForMarketProps {
   heading: string
   paragraph?: string
-  buttonText?: string
+  buttonText?: string // optional
 }
 
 const RentAccountForMarket: React.FC<RentAccountForMarketProps> = ({
   heading,
   paragraph,
-  buttonText = 'Book a Meeting Now',
+  buttonText,
 }) => {
   return (
     <div className="flex flex-col justify-center items-center mx-auto gap-[25px] w-full max-w-[1033px] h-auto text-center px-4">
@@ -43,8 +43,8 @@ const RentAccountForMarket: React.FC<RentAccountForMarketProps> = ({
         </motion.p>
       )}
 
-      {/* Button */}
-      <ButtonWithLogo buttonText={buttonText} />
+      {/* Conditional Button */}
+      {buttonText && <ButtonWithLogo buttonText={buttonText} />}
     </div>
   )
 }
