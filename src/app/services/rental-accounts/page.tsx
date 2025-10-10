@@ -53,6 +53,7 @@ function page() {
       <GetAccount accounts={accountData} heading='How do we do this?'/>
       <RentAccountForMarket
   heading="Rent a real LinkedIn account for your outreach marketing"
+  buttonText='Book a Meeting Now'
  
 />
 

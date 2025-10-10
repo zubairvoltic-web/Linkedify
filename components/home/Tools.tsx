@@ -48,7 +48,7 @@ const LinkedInToolsSection = () => {
               key={rowIndex}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: false }}
               transition={{
                 delay: rowIndex * 0.15,
                 duration: 0.8,

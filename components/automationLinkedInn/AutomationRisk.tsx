@@ -1,3 +1,5 @@
+/* eslint-disable react/no-unescaped-entities */
+
 'use client'
 import { motion } from 'framer-motion'
 import React from 'react'
@@ -12,12 +14,12 @@ function AutomationRisk() {
     {
       title: 'Negative perception:',
       description:
-        'Impersonal or intrusive automated messages can harm your brand or profile’s image. It’s crucial to keep communication authentic and considerate, which our team can guide you in achieving.',
+        "Impersonal or intrusive automated messages can harm your brand or profile's image. It's crucial to keep communication authentic and considerate, which our team can guide you in achieving.",
     },
     {
       title: 'LinkedIn limitations/quotas:',
       description:
-        'LinkedIn restricts automation to maintain genuine interactions. Misusing these tools can result in penalties or account suspensions. MirrorProfiles tools help you operate within LinkedIn’s rules, minimizing risk.',
+        "LinkedIn restricts automation to maintain genuine interactions. Misusing these tools can result in penalties or account suspensions. MirrorProfiles tools help you operate within LinkedIn's rules, minimizing risk.",
     },
   ]
 

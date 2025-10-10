@@ -93,12 +93,13 @@ function Prices() {
             className="group border-2 border-gradient-blue bg-[#0B0B1333] rounded-[12px] 
               flex flex-col items-center text-center px-6 py-8 
               transition-all hover:scale-[1.02] duration-300 hover:bg-[#0075FF]"
-            initial={{ opacity: 0, y: 50 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ delay: 0.2 * index, duration: 0.7, ease: "easeOut" }}
+             initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.4 }}
+              transition={{ duration: 0.6, ease:"easeOut"   }}
           >
             <h2
-              className="text-white font-semibold text-2xl mb-2 px-5 py-1 rounded-full transition-all duration-300 
+              className="text-white font-semibold text-2xl mb-2 px-5 py-1 border-gradient-blue rounded-full transition-all duration-300 
               group-hover:bg-white group-hover:text-[#0075FF]"
             >
               {plan.title}
@@ -114,7 +115,7 @@ function Prices() {
             </ul>
 
             <button
-              className="text-white font-semibold border border-white px-6 py-2 rounded-full 
+              className="text-white font-semibold  border-gradient-blue px-6 py-2 rounded-full 
                 transition-all duration-300 group-hover:bg-white group-hover:text-[#0075FF]"
             >
               Rent Account

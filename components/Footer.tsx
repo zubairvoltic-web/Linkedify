@@ -14,9 +14,22 @@ function Footer() {
             Services
           </h1>
           <ul className="space-y-2 text-white">
-            <li>Rental Accounts</li>
-            <li>Recovery LinkedIn Accounts</li>
-            <li>Consulting for Growth</li>
+            <li>
+              <Link href={"/services/rental-accounts"}>
+              Rent LinkedIn Accounts
+              </Link>
+            </li>
+            <li>
+              <Link href={"/services/consulting"}>
+              Consulting for Growth
+              </Link>
+            </li>
+            <li>
+              <Link href={"/services/recovery-linkedin"}>
+              Recover LinkedInn
+              </Link>
+            </li>
+           
           </ul>
         </div>
 
@@ -26,8 +39,16 @@ function Footer() {
             Resources
           </h1>
           <ul className="space-y-2 text-white">
-            <li>Blog</li>
-            <li>Our Guides</li>
+            <li>
+              <Link href={"/blog"}>
+              Blog
+              </Link>
+            </li>
+            <li>
+              <Link href={"/guides"}>
+              Guides
+              </Link>
+            </li>
             <li>Use Cases</li>
           </ul>
         </div>
@@ -38,9 +59,18 @@ function Footer() {
             Hidden
           </h1>
           <ul className="space-y-2 text-white">
-            <li>Automation LinkedIn</li>
-            <li>Generating Leads on LinkedIn</li>
-            <li>Prospection LinkedIn</li>
+            <li><Link href={"/automation-linkedin"}>
+            Automation LinkedIn</Link></li>
+            <li>
+              <Link href={"/automation-linkedin/tools"}>
+              Automation Tools
+              </Link>
+            </li>
+            <li>
+              <Link href={"/automation-linkedin/prices"}>
+              Automation Prices
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -53,7 +83,7 @@ function Footer() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <span className="text-white text-lg">Book a Meet</span>
-            <Link href="/rent-account">
+            <Link href="/services/rental-accounts">
               <motion.button
                 type="button"
                 className="bg-[#0075FF] text-white font-bold text-sm px-4 py-2 rounded-full hover:bg-[#0066DD] transition-colors"
